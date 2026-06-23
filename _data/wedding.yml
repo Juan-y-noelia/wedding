@@ -60,17 +60,6 @@ sections:
       - image: /assets/img/descarga (4).jpeg
       - image: /assets/img/descarga (4)-1.jpeg
       - image: /assets/img/descarga (3).jpeg
-  - type: dress_code
-    title: Código de vestimenta
-    description: Etiqueta formal — luce tu mejor look
-    notes: Por favor, sin niños
-  - type: gifts
-    title: Regalos
-    message: Vuestra presencia es el mejor regalo. Si aun así queréis contribuir a
-      nuestra luna de miel, os dejamos los datos.
-    bank_account: ES00 0000 0000 0000 0000 0000
-    bank_holder: Juan y Noelia
-    registry_label: Ver lista de bodas
   - type: accommodation
     title: Dónde dormir
     description: "Hemos pre-reservado habitaciones en estos hoteles:"
