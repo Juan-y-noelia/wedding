@@ -79,8 +79,7 @@ sections:
       personas. Alergias/dietas: [si aplica]."
     button_label: Confirmar por WhatsApp
   - type: photo_upload
-    title: Comparte tus fotos Poneros guapos ,de lo demás nos encargamos nosotros.
-      Os esperamos.
-    description: Sube tus fotos del día a nuestro álbum compartido
+    title: " Poneros guapos ,de lo demás nos encargamos nosotros. Os esperamos."
+    description: Comparte tus fotos .Sube tus fotos del día a nuestro álbum compartido
     url: https://photos.app.goo.gl/REEMPLAZAR
     button_label: Subir fotos
