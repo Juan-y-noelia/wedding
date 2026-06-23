@@ -71,3 +71,7 @@ sections:
     description: Comparte tus fotos .Sube tus fotos del día a nuestro álbum compartido
     url: https://photos.app.goo.gl/REEMPLAZAR
     button_label: Subir fotos
+  - type: rsvp
+    title: Intolerancias y/o alergias
+    description: Necesitamos que nos digáis si tenéis alguna intolerancia o alergias
+      , para poder tenerlo en cuenta y adaptar lo que necesitaís
