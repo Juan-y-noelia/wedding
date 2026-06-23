@@ -67,7 +67,9 @@ sections:
 
       Os rogamos que nos confirméis si queréis utilizar el servicio  de
       autobús. 
-    pickup_time: 12:00
+
+      Os diremos donde os recogerá para ir a la finca
+    pickup_time: Cuando termine la ceremonia
     pickup_location: Plaza de España, Madrid
   - type: rsvp
     title: Confirma asistencia
