@@ -278,7 +278,7 @@ section:nth-of-type(even) > * { max-width: var(--max); margin-left: auto; margin
 
 /* ===== Transport, RSVP, Photo upload ===== */
 .transport, .rsvp, .photo-upload { text-align: center; }
-.rsvp .deadline { color: var(--muted); margin: 1rem 0 2rem; }
+.rsvp .deadline { color: var(--muted); margin: 1rem auto 2rem; }
 
 /* ===== Buttons ===== */
 .btn {

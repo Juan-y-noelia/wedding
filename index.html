@@ -155,7 +155,7 @@
 <section class="rsvp">
   <h2>{{ w.rsvp.title }}</h2>
   <p>{{ w.rsvp.description }}</p>
-  <p class="deadline">Antes del <strong>{{ w.rsvp.deadline }}</strong></p>
+  {% if w.rsvp.deadline and w.rsvp.deadline != '' %}<p class="deadline">Antes del <strong>{{ w.rsvp.deadline }}</strong></p>{% endif %}
   <a id="rsvp-link"
      href="https://wa.me/{{ w.rsvp.whatsapp_number | replace: '+', '' | replace: ' ', '' }}?text={{ w.rsvp.whatsapp_message | url_encode }}"
      target="_blank" rel="noopener"
