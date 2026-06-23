@@ -71,7 +71,7 @@ section:nth-of-type(even) > * { max-width: var(--max); margin-left: auto; margin
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(250, 246, 240, 0.78);
+  background: rgba(250, 246, 240, 0.88);
   z-index: 0;
 }
 .hero-inner { max-width: 600px; position: relative; z-index: 1; }

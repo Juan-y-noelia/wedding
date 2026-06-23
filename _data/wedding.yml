@@ -14,7 +14,7 @@ date:
 hero:
   greeting: "Nos casamos"
   subtitle: "Y queremos que estés con nosotros"
-  background_image: "https://picsum.photos/seed/weddinghero/1600/1000"  # opcional, deja vacío para usar el gradiente
+  background_image: "https://picsum.photos/seed/brightbloom/1600/1000"  # opcional, deja vacío para usar el gradiente
 
 intro:
   enabled: true
