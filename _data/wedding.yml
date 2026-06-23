@@ -72,9 +72,9 @@ sections:
       para ir a la finca
   - type: rsvp
     title: Confirma asistencia
-    description: Por favor, confírmanos antes del 1 de septiembre
-    deadline: 1 de septiembre de 2026
-    whatsapp_number: "+34600000000"
+    description: Por favor, confírmanos lo antes posible
+    deadline: 10 de julio de 2026
+    whatsapp_number: "+34680654055"
     whatsapp_message: "¡Hola! Confirmo asistencia a la boda. Somos [número]
       personas. Alergias/dietas: [si aplica]."
     button_label: Confirmar por WhatsApp
