@@ -14,7 +14,7 @@ date:
 hero:
   greeting: "Nos casamos"
   subtitle: "Y queremos que estés con nosotros"
-  background_image: ""  # opcional, deja vacío para usar el gradiente por defecto
+  background_image: "https://picsum.photos/seed/weddinghero/1600/1000"  # opcional, deja vacío para usar el gradiente
 
 intro:
   enabled: true
@@ -59,17 +59,17 @@ gallery:
   title: "Nosotros"
   # Sube imágenes a /assets/img/ y referéncialas aquí.
   images:
-    - image: "https://placehold.co/600x800/d4b896/ffffff?text=Foto+1"
+    - image: "https://picsum.photos/seed/wedding1/600/800"
       caption: "Donde todo empezó"
-    - image: "https://placehold.co/600x800/c89090/ffffff?text=Foto+2"
+    - image: "https://picsum.photos/seed/wedding2/600/800"
       caption: "Primer viaje juntos"
-    - image: "https://placehold.co/600x800/8b9b7e/ffffff?text=Foto+3"
+    - image: "https://picsum.photos/seed/wedding3/600/800"
       caption: "La pedida"
-    - image: "https://placehold.co/600x800/d4b896/ffffff?text=Foto+4"
+    - image: "https://picsum.photos/seed/wedding4/600/800"
       caption: ""
-    - image: "https://placehold.co/600x800/c89090/ffffff?text=Foto+5"
+    - image: "https://picsum.photos/seed/wedding5/600/800"
       caption: ""
-    - image: "https://placehold.co/600x800/8b9b7e/ffffff?text=Foto+6"
+    - image: "https://picsum.photos/seed/wedding6/600/800"
       caption: ""
 
 dress_code:

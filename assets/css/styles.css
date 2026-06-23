@@ -7,8 +7,8 @@
   --olive: #8b9b7e;
   --ink: #2a2a2a;
   --muted: #6b6b6b;
-  --serif: 'Cormorant Garamond', Georgia, serif;
-  --sans: 'Lato', system-ui, sans-serif;
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'Montserrat', system-ui, sans-serif;
   --max: 720px;
 }
 
@@ -17,10 +17,10 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   font-family: var(--sans);
-  font-weight: 300;
+  font-weight: 400;
   color: var(--ink);
   background: var(--bg);
-  line-height: 1.6;
+  line-height: 1.7;
   font-size: 16px;
 }
 
@@ -67,7 +67,14 @@ section:nth-of-type(even) > * { max-width: var(--max); margin-left: auto; margin
   background-position: center;
   position: relative;
 }
-.hero-inner { max-width: 600px; }
+.hero[style*="background-image"]::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(250, 246, 240, 0.78);
+  z-index: 0;
+}
+.hero-inner { max-width: 600px; position: relative; z-index: 1; }
 .hero-greeting {
   text-transform: uppercase;
   letter-spacing: 0.4em;
@@ -78,7 +85,7 @@ section:nth-of-type(even) > * { max-width: var(--max); margin-left: auto; margin
 .hero-names {
   font-family: var(--serif);
   font-size: clamp(2.8rem, 10vw, 5.5rem);
-  font-weight: 300;
+  font-weight: 500;
   font-style: italic;
   margin: 0;
   line-height: 1.1;
