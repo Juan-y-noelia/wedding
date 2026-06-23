@@ -102,5 +102,5 @@ photo_upload:
   button_label: Subir fotos
 music:
   enabled: true
-  file: /assets/audio/background.mp3
+  file: /assets/audio/leberch-wedding-romantic-262606.mp3
   autoplay: false
