@@ -260,6 +260,7 @@ section:nth-of-type(even) > * { max-width: var(--max); margin-left: auto; margin
   margin: 1rem auto;
 }
 .bank code { font-size: 1.05rem; letter-spacing: 0.05em; }
+.gifts .btn { display: block; width: fit-content; margin: 1.5rem auto 0; }
 
 /* ===== Accommodation ===== */
 .hotels { list-style: none; padding: 0; }
