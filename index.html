@@ -21,7 +21,7 @@
 <button id="music-toggle" class="music-toggle" aria-label="Reproducir música">
   <span class="music-icon">♪</span>
 </button>
-<audio id="bg-music" src="{{ w.music.file | relative_url }}" loop preload="none"></audio>
+<audio id="bg-music" src="{{ w.music.file | relative_url }}" loop preload="metadata"></audio>
 {% endif %}
 
 <header class="hero" {% if w.hero.background_image != '' %}style="background-image: url('{{ w.hero.background_image | relative_url }}')"{% endif %}>
