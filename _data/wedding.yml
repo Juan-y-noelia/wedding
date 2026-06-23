@@ -60,12 +60,12 @@ sections:
       - image: /assets/img/descarga (4)-1.jpeg
       - image: /assets/img/descarga (3).jpeg
   - type: accommodation
-    title: Dónde dormir
-    description: "Hemos pre-reservado habitaciones en estos hoteles:"
+    title: ¿Dónde dormir?
+    description: Os dejamos algunas opciones
     hotels:
-      - name: Hotel Plaza
-        description: 5 min en coche del lugar
-        url: https://example.com
+      - name: Hotel Condestable Iranzo
+        description: A menos de 2 minutos a pie, de donde os dejará el autobús
+        url: https://www.tripadvisor.es/Hotel_Review-g315916-d273920-Reviews-Hotel_Condestable_Iranzo-Jaen_Province_of_Jaen_Andalucia.html
       - name: Hostal La Sierra
         description: Opción económica, 10 min
   - type: transport
