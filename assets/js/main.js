@@ -39,11 +39,16 @@
       iconOff.style.display = on ? 'none' : '';
       btn.setAttribute('aria-label', on ? 'Silenciar música' : 'Reproducir música');
     };
-    audio.addEventListener('play', () => setPlaying(true));
-    audio.addEventListener('pause', () => setPlaying(false));
     btn.addEventListener('click', () => {
-      if (audio.paused) audio.play().catch(() => {});
-      else audio.pause();
+      if (audio.paused) {
+        audio.play().catch((err) => console.error('audio play failed', err));
+        setPlaying(true);
+      } else {
+        audio.pause();
+        setPlaying(false);
+      }
     });
+    // ponytail: por si algo externo pausa el audio (fin de pestaña, etc.), resincroniza.
+    audio.addEventListener('pause', () => setPlaying(false));
   }
 })();
