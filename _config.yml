@@ -1,0 +1,15 @@
+title: Juan y Noelia
+description: Nuestra boda
+url: "https://juan-y-noelia.github.io"
+baseurl: "/wedding"
+
+# ponytail: GitHub Pages compila Jekyll en cuanto haces push. Sin Actions, sin builds.
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - README.md
+  - .pages.yml
+  - Gemfile
+  - Gemfile.lock
+  - vendor

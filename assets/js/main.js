@@ -1,0 +1,43 @@
+// ponytail: vanilla JS, sin librerías. Cuenta atrás + toggle de música.
+
+(function () {
+  const cd = document.getElementById('countdown');
+  if (cd) {
+    const target = new Date(cd.dataset.target).getTime();
+    const $d = document.getElementById('cd-days');
+    const $h = document.getElementById('cd-hours');
+    const $m = document.getElementById('cd-mins');
+    const $s = document.getElementById('cd-secs');
+
+    function tick() {
+      const diff = target - Date.now();
+      if (diff <= 0) {
+        $d.textContent = $h.textContent = $m.textContent = $s.textContent = '0';
+        return;
+      }
+      const days = Math.floor(diff / 86400000);
+      const hours = Math.floor((diff % 86400000) / 3600000);
+      const mins = Math.floor((diff % 3600000) / 60000);
+      const secs = Math.floor((diff % 60000) / 1000);
+      $d.textContent = days;
+      $h.textContent = String(hours).padStart(2, '0');
+      $m.textContent = String(mins).padStart(2, '0');
+      $s.textContent = String(secs).padStart(2, '0');
+    }
+    tick();
+    setInterval(tick, 1000);
+  }
+
+  const audio = document.getElementById('bg-music');
+  const btn = document.getElementById('music-toggle');
+  if (audio && btn) {
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play().then(() => btn.classList.add('playing')).catch(() => {});
+      } else {
+        audio.pause();
+        btn.classList.remove('playing');
+      }
+    });
+  }
+})();

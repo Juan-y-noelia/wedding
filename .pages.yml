@@ -1,0 +1,168 @@
+# Configuración de PagesCMS. Edita el contenido en https://app.pagescms.org
+# Toda la invitación se controla desde un único archivo: _data/wedding.yml
+
+media:
+  input: assets/img
+  output: /assets/img
+
+content:
+  - name: wedding
+    label: Invitación
+    path: _data/wedding.yml
+    type: file
+    fields:
+      - name: couple
+        label: Los novios
+        type: object
+        fields:
+          - { name: name1, label: Nombre 1, type: string }
+          - { name: name2, label: Nombre 2, type: string }
+          - { name: hashtag, label: Hashtag, type: string }
+
+      - name: date
+        label: Fecha
+        type: object
+        fields:
+          - { name: iso, label: "Fecha y hora (ISO, p.ej. 2026-09-27T14:30:00+02:00)", type: string }
+          - { name: display, label: "Fecha visible (texto)", type: string }
+
+      - name: hero
+        label: Portada
+        type: object
+        fields:
+          - { name: greeting, label: Saludo, type: string }
+          - { name: subtitle, label: Subtítulo, type: string }
+          - { name: background_image, label: Imagen de fondo (opcional), type: image }
+
+      - name: intro
+        label: Introducción
+        type: object
+        fields:
+          - { name: enabled, label: Mostrar sección, type: boolean }
+          - { name: title, label: Título, type: string }
+          - { name: body, label: Texto, type: text }
+
+      - name: schedule
+        label: Cronograma
+        type: object
+        fields:
+          - { name: enabled, label: Mostrar sección, type: boolean }
+          - { name: title, label: Título, type: string }
+          - name: events
+            label: Eventos
+            type: object
+            list: true
+            fields:
+              - { name: time, label: Hora, type: string }
+              - { name: title, label: Título, type: string }
+              - { name: description, label: Descripción, type: string }
+
+      - name: venues
+        label: Lugares
+        type: object
+        fields:
+          - name: ceremony
+            label: Ceremonia
+            type: object
+            fields:
+              - { name: name, label: Nombre del lugar, type: string }
+              - { name: address, label: Dirección, type: string }
+              - { name: maps_url, label: URL de Google Maps, type: string }
+          - name: reception
+            label: Celebración
+            type: object
+            fields:
+              - { name: name, label: Nombre del lugar, type: string }
+              - { name: address, label: Dirección, type: string }
+              - { name: maps_url, label: URL de Google Maps, type: string }
+
+      - name: gallery
+        label: Galería
+        type: object
+        fields:
+          - { name: enabled, label: Mostrar sección, type: boolean }
+          - { name: title, label: Título, type: string }
+          - name: images
+            label: Imágenes
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Imagen, type: image }
+              - { name: caption, label: Pie de foto, type: string }
+
+      - name: dress_code
+        label: Código de vestimenta
+        type: object
+        fields:
+          - { name: enabled, label: Mostrar sección, type: boolean }
+          - { name: title, label: Título, type: string }
+          - { name: description, label: Descripción, type: string }
+          - { name: notes, label: Notas extra, type: string }
+
+      - name: gifts
+        label: Regalos
+        type: object
+        fields:
+          - { name: enabled, label: Mostrar sección, type: boolean }
+          - { name: title, label: Título, type: string }
+          - { name: message, label: Mensaje, type: text }
+          - { name: bank_account, label: Cuenta bancaria (IBAN), type: string }
+          - { name: bank_holder, label: Titular, type: string }
+          - { name: registry_url, label: URL lista de bodas (opcional), type: string }
+          - { name: registry_label, label: Texto del botón, type: string }
+
+      - name: accommodation
+        label: Hospedaje
+        type: object
+        fields:
+          - { name: enabled, label: Mostrar sección, type: boolean }
+          - { name: title, label: Título, type: string }
+          - { name: description, label: Descripción, type: string }
+          - name: hotels
+            label: Hoteles
+            type: object
+            list: true
+            fields:
+              - { name: name, label: Nombre, type: string }
+              - { name: description, label: Descripción, type: string }
+              - { name: url, label: URL (opcional), type: string }
+
+      - name: transport
+        label: Transporte
+        type: object
+        fields:
+          - { name: enabled, label: Mostrar sección, type: boolean }
+          - { name: title, label: Título, type: string }
+          - { name: description, label: Descripción, type: text }
+          - { name: pickup_time, label: Hora de salida, type: string }
+          - { name: pickup_location, label: Lugar de salida, type: string }
+
+      - name: rsvp
+        label: RSVP (WhatsApp)
+        type: object
+        fields:
+          - { name: enabled, label: Mostrar sección, type: boolean }
+          - { name: title, label: Título, type: string }
+          - { name: description, label: Descripción, type: string }
+          - { name: deadline, label: Fecha límite, type: string }
+          - { name: whatsapp_number, label: "Número (con prefijo, p.ej. +34600000000)", type: string }
+          - { name: whatsapp_message, label: Mensaje pre-rellenado, type: text }
+          - { name: button_label, label: Texto del botón, type: string }
+
+      - name: photo_upload
+        label: Subida de fotos
+        type: object
+        fields:
+          - { name: enabled, label: Mostrar sección, type: boolean }
+          - { name: title, label: Título, type: string }
+          - { name: description, label: Descripción, type: string }
+          - { name: url, label: "URL del álbum (Google Photos, Drive, etc.)", type: string }
+          - { name: button_label, label: Texto del botón, type: string }
+
+      - name: music
+        label: Música
+        type: object
+        fields:
+          - { name: enabled, label: Mostrar reproductor, type: boolean }
+          - { name: file, label: "Ruta del MP3 (p.ej. /assets/audio/song.mp3)", type: string }
+          - { name: autoplay, label: Reproducir automáticamente, type: boolean }

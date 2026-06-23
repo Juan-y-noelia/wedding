@@ -1,0 +1,335 @@
+/* Paleta: crema + beige cálido + rosa empolvado + verde oliva apagado */
+:root {
+  --bg: #faf6f0;
+  --bg-alt: #f1ebe0;
+  --beige: #d4b896;
+  --rose: #c89090;
+  --olive: #8b9b7e;
+  --ink: #2a2a2a;
+  --muted: #6b6b6b;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Lato', system-ui, sans-serif;
+  --max: 720px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-weight: 300;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+h1, h2, h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  margin: 0 0 0.5em;
+}
+h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+h2::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 1px;
+  background: var(--beige);
+  margin: 1rem auto 0;
+}
+p { margin: 0 0 1rem; }
+
+section {
+  padding: 4rem 1.5rem;
+  max-width: var(--max);
+  margin: 0 auto;
+}
+section:nth-of-type(even) { background: var(--bg-alt); max-width: none; }
+section:nth-of-type(even) > * { max-width: var(--max); margin-left: auto; margin-right: auto; }
+
+/* ===== Hero ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  background: linear-gradient(135deg, var(--bg) 0%, var(--bg-alt) 50%, #e8dcc8 100%);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.hero-inner { max-width: 600px; }
+.hero-greeting {
+  text-transform: uppercase;
+  letter-spacing: 0.4em;
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+.hero-names {
+  font-family: var(--serif);
+  font-size: clamp(2.8rem, 10vw, 5.5rem);
+  font-weight: 300;
+  font-style: italic;
+  margin: 0;
+  line-height: 1.1;
+}
+.hero-names .amp {
+  display: block;
+  font-size: 0.6em;
+  color: var(--rose);
+  margin: 0.2em 0;
+}
+.hero-date {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  letter-spacing: 0.15em;
+  margin-top: 1.5rem;
+  color: var(--ink);
+}
+.hero-subtitle {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+}
+.scroll-hint {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.5rem;
+  color: var(--beige);
+  animation: bounce 2s infinite;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(8px); }
+}
+
+/* ===== Countdown ===== */
+.countdown-section { text-align: center; }
+#countdown {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+#countdown > div {
+  background: var(--bg);
+  border: 1px solid var(--beige);
+  padding: 1.2rem 0.8rem;
+  min-width: 80px;
+  border-radius: 4px;
+}
+#countdown strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 2.2rem;
+  color: var(--rose);
+  font-weight: 400;
+}
+#countdown span {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.7rem;
+  color: var(--muted);
+  margin-top: 0.3rem;
+}
+
+/* ===== Intro ===== */
+.intro { text-align: center; }
+.intro p {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--ink);
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+/* ===== Timeline ===== */
+.timeline {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 480px;
+}
+.timeline li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px dashed var(--beige);
+}
+.timeline li:last-child { border-bottom: 0; }
+.timeline .time {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  color: var(--rose);
+  min-width: 70px;
+}
+.timeline strong { font-family: var(--serif); font-size: 1.1rem; }
+.timeline p { margin: 0.2rem 0 0; color: var(--muted); font-size: 0.9rem; }
+
+/* ===== Venues ===== */
+.venues-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+@media (min-width: 600px) {
+  .venues-grid { grid-template-columns: 1fr 1fr; }
+}
+.venues article {
+  text-align: center;
+  padding: 1.5rem;
+  background: var(--bg);
+  border: 1px solid var(--beige);
+}
+.venues h3 {
+  font-style: italic;
+  color: var(--rose);
+}
+.venue-name { font-weight: 700; font-family: var(--serif); font-size: 1.2rem; }
+
+/* ===== Gallery ===== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+@media (min-width: 600px) {
+  .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+}
+.gallery figure { margin: 0; position: relative; overflow: hidden; }
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  aspect-ratio: 3/4;
+  transition: transform 0.4s ease;
+}
+.gallery figure:hover img { transform: scale(1.05); }
+.gallery figcaption {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+/* ===== Dress code ===== */
+.dress-code { text-align: center; }
+.dress-code .big {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-style: italic;
+}
+.dress-code .small { color: var(--muted); font-size: 0.95rem; }
+
+/* ===== Gifts ===== */
+.gifts { text-align: center; }
+.bank {
+  font-family: var(--sans);
+  background: var(--bg);
+  border: 1px solid var(--beige);
+  padding: 1rem;
+  display: inline-block;
+  margin: 1rem auto;
+}
+.bank code { font-size: 1.05rem; letter-spacing: 0.05em; }
+
+/* ===== Accommodation ===== */
+.hotels { list-style: none; padding: 0; }
+.hotels li {
+  padding: 1rem 0;
+  border-bottom: 1px dashed var(--beige);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.hotels li:last-child { border: 0; }
+.hotels strong { font-family: var(--serif); font-size: 1.15rem; }
+.hotels a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rose); }
+.hotels span { color: var(--muted); font-size: 0.9rem; }
+
+/* ===== Transport, RSVP, Photo upload ===== */
+.transport, .rsvp, .photo-upload { text-align: center; }
+.rsvp .deadline { color: var(--muted); margin: 1rem 0 2rem; }
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  font-family: var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.8rem;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  text-decoration: none;
+  background: transparent;
+  transition: all 0.2s;
+  margin-top: 0.5rem;
+}
+.btn:hover { background: var(--ink); color: var(--bg); }
+.btn-primary {
+  background: var(--rose);
+  color: #fff;
+  border-color: var(--rose);
+  padding: 1rem 2.4rem;
+}
+.btn-primary:hover { background: var(--ink); border-color: var(--ink); }
+
+/* ===== Music toggle ===== */
+.music-toggle {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--rose);
+  border: 0;
+  color: #fff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+.music-toggle:hover { transform: scale(1.1); }
+.music-toggle.playing { animation: spin 4s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  background: var(--ink);
+  color: var(--bg);
+}
+footer .hashtag {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.4rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+footer .small { font-size: 0.85rem; opacity: 0.7; margin: 0; }

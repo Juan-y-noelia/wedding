@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.data.wedding.couple.name1 }} &amp; {{ site.data.wedding.couple.name2 }} — {{ site.data.wedding.date.display }}</title>
+  <meta name="description" content="Invitación de boda de {{ site.data.wedding.couple.name1 }} y {{ site.data.wedding.couple.name2 }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}">
+</head>
+<body>
+
+{% assign w = site.data.wedding %}
+
+{% if w.music.enabled %}
+<button id="music-toggle" class="music-toggle" aria-label="Reproducir música">
+  <span class="music-icon">♪</span>
+</button>
+<audio id="bg-music" src="{{ w.music.file | relative_url }}" loop preload="none"></audio>
+{% endif %}
+
+<header class="hero" {% if w.hero.background_image != '' %}style="background-image: url('{{ w.hero.background_image | relative_url }}')"{% endif %}>
+  <div class="hero-inner">
+    <p class="hero-greeting">{{ w.hero.greeting }}</p>
+    <h1 class="hero-names">
+      <span>{{ w.couple.name1 }}</span>
+      <span class="amp">&amp;</span>
+      <span>{{ w.couple.name2 }}</span>
+    </h1>
+    <p class="hero-date">{{ w.date.display }}</p>
+    <p class="hero-subtitle">{{ w.hero.subtitle }}</p>
+    <div class="scroll-hint" aria-hidden="true">↓</div>
+  </div>
+</header>
+
+<section class="countdown-section">
+  <h2>Cuenta atrás</h2>
+  <div id="countdown" data-target="{{ w.date.iso }}">
+    <div><strong id="cd-days">--</strong><span>días</span></div>
+    <div><strong id="cd-hours">--</strong><span>horas</span></div>
+    <div><strong id="cd-mins">--</strong><span>min</span></div>
+    <div><strong id="cd-secs">--</strong><span>seg</span></div>
+  </div>
+</section>
+
+{% if w.intro.enabled %}
+<section class="intro">
+  <h2>{{ w.intro.title }}</h2>
+  <p>{{ w.intro.body }}</p>
+</section>
+{% endif %}
+
+{% if w.schedule.enabled %}
+<section class="schedule">
+  <h2>{{ w.schedule.title }}</h2>
+  <ol class="timeline">
+    {% for ev in w.schedule.events %}
+    <li>
+      <span class="time">{{ ev.time }}</span>
+      <div>
+        <strong>{{ ev.title }}</strong>
+        {% if ev.description != '' %}<p>{{ ev.description }}</p>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endif %}
+
+<section class="venues">
+  <h2>Dónde</h2>
+  <div class="venues-grid">
+    <article>
+      <h3>Ceremonia</h3>
+      <p class="venue-name">{{ w.venues.ceremony.name }}</p>
+      <p>{{ w.venues.ceremony.address }}</p>
+      <a href="{{ w.venues.ceremony.maps_url }}" target="_blank" rel="noopener" class="btn">Ver en el mapa</a>
+    </article>
+    <article>
+      <h3>Celebración</h3>
+      <p class="venue-name">{{ w.venues.reception.name }}</p>
+      <p>{{ w.venues.reception.address }}</p>
+      <a href="{{ w.venues.reception.maps_url }}" target="_blank" rel="noopener" class="btn">Ver en el mapa</a>
+    </article>
+  </div>
+</section>
+
+{% if w.gallery.enabled %}
+<section class="gallery">
+  <h2>{{ w.gallery.title }}</h2>
+  <div class="gallery-grid">
+    {% for img in w.gallery.images %}
+    <figure>
+      <img src="{{ img.image }}" alt="{{ img.caption }}" loading="lazy">
+      {% if img.caption != '' %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
+    </figure>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if w.dress_code.enabled %}
+<section class="dress-code">
+  <h2>{{ w.dress_code.title }}</h2>
+  <p class="big">{{ w.dress_code.description }}</p>
+  {% if w.dress_code.notes != '' %}<p class="small">{{ w.dress_code.notes }}</p>{% endif %}
+</section>
+{% endif %}
+
+{% if w.gifts.enabled %}
+<section class="gifts">
+  <h2>{{ w.gifts.title }}</h2>
+  <p>{{ w.gifts.message }}</p>
+  <p class="bank"><code>{{ w.gifts.bank_account }}</code><br><small>{{ w.gifts.bank_holder }}</small></p>
+  {% if w.gifts.registry_url != '' %}
+  <a href="{{ w.gifts.registry_url }}" target="_blank" rel="noopener" class="btn">{{ w.gifts.registry_label }}</a>
+  {% endif %}
+</section>
+{% endif %}
+
+{% if w.accommodation.enabled %}
+<section class="accommodation">
+  <h2>{{ w.accommodation.title }}</h2>
+  <p>{{ w.accommodation.description }}</p>
+  <ul class="hotels">
+    {% for h in w.accommodation.hotels %}
+    <li>
+      {% if h.url != '' %}<a href="{{ h.url }}" target="_blank" rel="noopener"><strong>{{ h.name }}</strong></a>{% else %}<strong>{{ h.name }}</strong>{% endif %}
+      <span>{{ h.description }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if w.transport.enabled %}
+<section class="transport">
+  <h2>{{ w.transport.title }}</h2>
+  <p>{{ w.transport.description }}</p>
+  <p><strong>Salida:</strong> {{ w.transport.pickup_time }} — {{ w.transport.pickup_location }}</p>
+</section>
+{% endif %}
+
+{% if w.rsvp.enabled %}
+<section class="rsvp">
+  <h2>{{ w.rsvp.title }}</h2>
+  <p>{{ w.rsvp.description }}</p>
+  <p class="deadline">Antes del <strong>{{ w.rsvp.deadline }}</strong></p>
+  <a id="rsvp-link"
+     href="https://wa.me/{{ w.rsvp.whatsapp_number | replace: '+', '' | replace: ' ', '' }}?text={{ w.rsvp.whatsapp_message | url_encode }}"
+     target="_blank" rel="noopener"
+     class="btn btn-primary">{{ w.rsvp.button_label }}</a>
+</section>
+{% endif %}
+
+{% if w.photo_upload.enabled %}
+<section class="photo-upload">
+  <h2>{{ w.photo_upload.title }}</h2>
+  <p>{{ w.photo_upload.description }}</p>
+  <a href="{{ w.photo_upload.url }}" target="_blank" rel="noopener" class="btn">{{ w.photo_upload.button_label }}</a>
+</section>
+{% endif %}
+
+<footer>
+  <p class="hashtag">{{ w.couple.hashtag }}</p>
+  <p class="small">{{ w.couple.name1 }} &amp; {{ w.couple.name2 }} · {{ w.date.display }}</p>
+</footer>
+
+<script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+</body>
+</html>
