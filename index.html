@@ -62,7 +62,7 @@
     {% for ev in w.schedule.events %}
     <li>
       {%- comment -%} ponytail: YAML 1.1 parsea "13:00" como sexagesimal (780). Si no contiene ':', recomponer. {%- endcomment -%}
-      <span class="time">{%- if ev.time contains ':' -%}{{ ev.time }}{%- else -%}{% assign h = ev.time | divided_by: 60 %}{% assign m = ev.time | modulo: 60 %}{% if h < 10 %}0{% endif %}{{ h }}:{% if m < 10 %}0{% endif %}{{ m }}{%- endif -%}</span>
+      <span class="time">{%- if ev.time contains ':' -%}{{ ev.time }}{%- else -%}{% assign h = ev.time | divided_by: 60 | floor %}{% assign m = ev.time | modulo: 60 | floor %}{% if h < 10 %}0{% endif %}{{ h }}:{% if m < 10 %}0{% endif %}{{ m }}{%- endif -%}</span>
       <div>
         <strong>{{ ev.title }}</strong>
         {% if ev.description != '' %}<p>{{ ev.description }}</p>{% endif %}
