@@ -31,13 +31,10 @@
   const audio = document.getElementById('bg-music');
   const btn = document.getElementById('music-toggle');
   if (audio && btn) {
-    const icon = btn.querySelector('.music-icon');
     const setPlaying = (on) => {
       btn.classList.toggle('playing', on);
-      icon.textContent = on ? '🔊' : '🔇';
       btn.setAttribute('aria-label', on ? 'Silenciar música' : 'Reproducir música');
     };
-    // ponytail: escuchar los eventos del <audio> es más fiable que esperar el promise de play().
     audio.addEventListener('play', () => setPlaying(true));
     audio.addEventListener('pause', () => setPlaying(false));
     btn.addEventListener('click', () => {
