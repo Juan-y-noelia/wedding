@@ -1,3 +1,7 @@
+# Cambia estos tres campos cuando forquees el repo:
+#   title    — nombre visible (no se muestra en la página, solo en feeds y metadatos)
+#   url      — dominio raíz: https://<tu-usuario>.github.io
+#   baseurl  — subruta del repo: /<tu-repo>  (vacío "" si despliegas en <user>.github.io)
 title: Juan y Noelia
 description: Nuestra boda
 url: "https://juan-y-noelia.github.io"
@@ -9,6 +13,7 @@ permalink: pretty
 
 exclude:
   - README.md
+  - LICENSE
   - .pages.yml
   - Gemfile
   - Gemfile.lock
