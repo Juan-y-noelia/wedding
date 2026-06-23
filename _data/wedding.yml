@@ -6,25 +6,27 @@ date:
   iso: "20"
   display: 25 de julio de 2026
 hero:
-  greeting: Nos casamos
-  subtitle: Y queremos que estés con nosotros
-  background_image: /assets/img/istockphoto-1368004438-1024x1024.jpg
+  greeting: Tras 8 años, 6 meses y 5 días, hay momentos en la vida que merecen ser
+    celebrados con el corazón abierto, rodeados de quienes nos quieren.
+  subtitle: Queremos invitaros a formar parte de uno de los días más importantes
+    de nuestras vidas. Una nueva etapa, con la que soñamos, y que nos hace mucha
+    ilusión compartir con vosotros.
+  background_image: /assets/img/1000075734.png
 music:
   enabled: true
-  file: /assets/audio/leberch-wedding-romantic-262606.mp3
-  autoplay: false
+  autoplay: true
 sections:
   - type: countdown
     title: Cuenta atrás
   - type: intro
     title: Nuestra historia
     body: Después de muchos años compartiendo viajes, risas y planes, queremos
-      celebrarlo con quienes nos habéis acompañado en el camino. Reservad el día
-      — os esperamos.
+      celebrarlo con quienes nos habéis acompañado en el camino. Poneros guapos
+      ,de lo demás nos encargamos nosotros. Os esperamos.
   - type: schedule
     title: El día
     events:
-      - time: 13:00
+      - time: "20"
         title: Recepción
         description: Bienvenida en los jardines
       - time: 13:30
@@ -41,9 +43,8 @@ sections:
   - type: venues
     title: Dónde
     ceremony:
-      name: Iglesia de San Francisco
-      address: Calle Mayor 1, 28001 Madrid
-      maps_url: https://maps.google.com/?q=Iglesia+de+San+Francisco+Madrid
+      name: Iglesia  de San Bartolomé
+      maps_url: google.com/maps/place/Iglesia+de+San+Bartolomé/@37.7680059,-3.7911946,17z/data=!3m2!4b1!5s0xd6dd77322e83611:0x9fc002b94844dfc7!4m6!3m5!1s0xd6dd77321308c19:0xfae9cb165d29da74!8m2!3d37.7680059!4d-3.7911946!16s%2Fg%2F122dycc7?entry=tts&g_ep=EgoyMDI2MDYxMy4wIPu8ASoASAFQAw%3D%3D&skid=113e30c9-1ab5-4697-aac9-30e9400c2e7e
     reception:
       name: Finca Los Olivos
       address: Ctra. de la Sierra km 12, Madrid
