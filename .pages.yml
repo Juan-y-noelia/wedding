@@ -46,135 +46,6 @@ content:
             options:
               media: images
 
-      - name: intro
-        label: Introducción
-        type: object
-        fields:
-          - { name: enabled, label: Mostrar sección, type: boolean }
-          - { name: title, label: Título, type: string }
-          - { name: body, label: Texto, type: text }
-
-      - name: schedule
-        label: Cronograma
-        type: object
-        fields:
-          - { name: enabled, label: Mostrar sección, type: boolean }
-          - { name: title, label: Título, type: string }
-          - name: events
-            label: Eventos
-            type: object
-            list: true
-            fields:
-              - { name: time, label: Hora, type: string }
-              - { name: title, label: Título, type: string }
-              - { name: description, label: Descripción, type: string }
-
-      - name: venues
-        label: Lugares
-        type: object
-        fields:
-          - name: ceremony
-            label: Ceremonia
-            type: object
-            fields:
-              - { name: name, label: Nombre del lugar, type: string }
-              - { name: address, label: Dirección, type: string }
-              - { name: maps_url, label: URL de Google Maps, type: string }
-          - name: reception
-            label: Celebración
-            type: object
-            fields:
-              - { name: name, label: Nombre del lugar, type: string }
-              - { name: address, label: Dirección, type: string }
-              - { name: maps_url, label: URL de Google Maps, type: string }
-
-      - name: gallery
-        label: Galería
-        type: object
-        fields:
-          - { name: enabled, label: Mostrar sección, type: boolean }
-          - { name: title, label: Título, type: string }
-          - name: images
-            label: Imágenes
-            type: object
-            list: true
-            fields:
-              - name: image
-                label: Imagen
-                type: image
-                options:
-                  media: images
-              - { name: caption, label: Pie de foto, type: string }
-
-      - name: dress_code
-        label: Código de vestimenta
-        type: object
-        fields:
-          - { name: enabled, label: Mostrar sección, type: boolean }
-          - { name: title, label: Título, type: string }
-          - { name: description, label: Descripción, type: string }
-          - { name: notes, label: Notas extra, type: string }
-
-      - name: gifts
-        label: Regalos
-        type: object
-        fields:
-          - { name: enabled, label: Mostrar sección, type: boolean }
-          - { name: title, label: Título, type: string }
-          - { name: message, label: Mensaje, type: text }
-          - { name: bank_account, label: Cuenta bancaria (IBAN), type: string }
-          - { name: bank_holder, label: Titular, type: string }
-          - { name: registry_url, label: URL lista de bodas (opcional), type: string }
-          - { name: registry_label, label: Texto del botón, type: string }
-
-      - name: accommodation
-        label: Hospedaje
-        type: object
-        fields:
-          - { name: enabled, label: Mostrar sección, type: boolean }
-          - { name: title, label: Título, type: string }
-          - { name: description, label: Descripción, type: string }
-          - name: hotels
-            label: Hoteles
-            type: object
-            list: true
-            fields:
-              - { name: name, label: Nombre, type: string }
-              - { name: description, label: Descripción, type: string }
-              - { name: url, label: URL (opcional), type: string }
-
-      - name: transport
-        label: Transporte
-        type: object
-        fields:
-          - { name: enabled, label: Mostrar sección, type: boolean }
-          - { name: title, label: Título, type: string }
-          - { name: description, label: Descripción, type: text }
-          - { name: pickup_time, label: Hora de salida, type: string }
-          - { name: pickup_location, label: Lugar de salida, type: string }
-
-      - name: rsvp
-        label: RSVP (WhatsApp)
-        type: object
-        fields:
-          - { name: enabled, label: Mostrar sección, type: boolean }
-          - { name: title, label: Título, type: string }
-          - { name: description, label: Descripción, type: string }
-          - { name: deadline, label: Fecha límite, type: string }
-          - { name: whatsapp_number, label: "Número (con prefijo, p.ej. +34600000000)", type: string }
-          - { name: whatsapp_message, label: Mensaje pre-rellenado, type: text }
-          - { name: button_label, label: Texto del botón, type: string }
-
-      - name: photo_upload
-        label: Subida de fotos
-        type: object
-        fields:
-          - { name: enabled, label: Mostrar sección, type: boolean }
-          - { name: title, label: Título, type: string }
-          - { name: description, label: Descripción, type: string }
-          - { name: url, label: "URL del álbum (Google Photos, Drive, etc.)", type: string }
-          - { name: button_label, label: Texto del botón, type: string }
-
       - name: music
         label: Música
         type: object
@@ -187,3 +58,125 @@ content:
               media: audio
               extensions: [mp3, ogg, m4a, wav]
           - { name: autoplay, label: Reproducir automáticamente, type: boolean }
+
+      - name: sections
+        label: Secciones (arrastra para reordenar)
+        type: block
+        list: true
+        blockKey: type
+        blocks:
+          - name: countdown
+            label: Cuenta atrás
+            fields:
+              - { name: title, label: Título, type: string }
+
+          - name: intro
+            label: Introducción
+            fields:
+              - { name: title, label: Título, type: string }
+              - { name: body, label: Texto, type: text }
+
+          - name: schedule
+            label: Cronograma
+            fields:
+              - { name: title, label: Título, type: string }
+              - name: events
+                label: Eventos
+                type: object
+                list: true
+                fields:
+                  - { name: time, label: Hora, type: string }
+                  - { name: title, label: Título, type: string }
+                  - { name: description, label: Descripción, type: string }
+
+          - name: venues
+            label: Lugares (ceremonia + celebración)
+            fields:
+              - { name: title, label: Título, type: string }
+              - name: ceremony
+                label: Ceremonia
+                type: object
+                fields:
+                  - { name: name, label: Nombre del lugar, type: string }
+                  - { name: address, label: Dirección, type: string }
+                  - { name: maps_url, label: URL de Google Maps, type: string }
+              - name: reception
+                label: Celebración
+                type: object
+                fields:
+                  - { name: name, label: Nombre del lugar, type: string }
+                  - { name: address, label: Dirección, type: string }
+                  - { name: maps_url, label: URL de Google Maps, type: string }
+
+          - name: gallery
+            label: Galería
+            fields:
+              - { name: title, label: Título, type: string }
+              - name: images
+                label: Imágenes
+                type: object
+                list: true
+                fields:
+                  - name: image
+                    label: Imagen
+                    type: image
+                    options:
+                      media: images
+                  - { name: caption, label: Pie de foto, type: string }
+
+          - name: dress_code
+            label: Código de vestimenta
+            fields:
+              - { name: title, label: Título, type: string }
+              - { name: description, label: Descripción, type: string }
+              - { name: notes, label: Notas extra, type: string }
+
+          - name: gifts
+            label: Regalos
+            fields:
+              - { name: title, label: Título, type: string }
+              - { name: message, label: Mensaje, type: text }
+              - { name: bank_account, label: Cuenta bancaria (IBAN), type: string }
+              - { name: bank_holder, label: Titular, type: string }
+              - { name: registry_url, label: URL lista de bodas (opcional), type: string }
+              - { name: registry_label, label: Texto del botón, type: string }
+
+          - name: accommodation
+            label: Hospedaje
+            fields:
+              - { name: title, label: Título, type: string }
+              - { name: description, label: Descripción, type: string }
+              - name: hotels
+                label: Hoteles
+                type: object
+                list: true
+                fields:
+                  - { name: name, label: Nombre, type: string }
+                  - { name: description, label: Descripción, type: string }
+                  - { name: url, label: URL (opcional), type: string }
+
+          - name: transport
+            label: Transporte
+            fields:
+              - { name: title, label: Título, type: string }
+              - { name: description, label: Descripción, type: text }
+              - { name: pickup_time, label: Hora de salida, type: string }
+              - { name: pickup_location, label: Lugar de salida, type: string }
+
+          - name: rsvp
+            label: RSVP (WhatsApp)
+            fields:
+              - { name: title, label: Título, type: string }
+              - { name: description, label: Descripción, type: string }
+              - { name: deadline, label: Fecha límite (opcional), type: string }
+              - { name: whatsapp_number, label: "Número (con prefijo, p.ej. +34600000000)", type: string }
+              - { name: whatsapp_message, label: Mensaje pre-rellenado, type: text }
+              - { name: button_label, label: Texto del botón, type: string }
+
+          - name: photo_upload
+            label: Subida de fotos
+            fields:
+              - { name: title, label: Título, type: string }
+              - { name: description, label: Descripción, type: string }
+              - { name: url, label: "URL del álbum (Google Photos, Drive, etc.)", type: string }
+              - { name: button_label, label: Texto del botón, type: string }

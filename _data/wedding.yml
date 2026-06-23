@@ -1,3 +1,4 @@
+# Configuración fija (siempre presente, posiciones fijas)
 couple:
   name1: Juan
   name2: Noelia
@@ -9,98 +10,95 @@ hero:
   greeting: Nos casamos
   subtitle: Y queremos que estés con nosotros
   background_image: /assets/img/istockphoto-1368004438-1024x1024.jpg
-intro:
-  enabled: true
-  title: Nuestra historia
-  body: Después de muchos años compartiendo viajes, risas y planes, queremos
-    celebrarlo con quienes nos habéis acompañado en el camino. Reservad el día —
-    os esperamos.
-schedule:
-  enabled: true
-  title: El día
-  events:
-    - time: 13:00
-      title: Recepción
-      description: Bienvenida en los jardines
-    - time: 13:30
-      title: Ceremonia
-      description: Iglesia de San Francisco
-    - time: 15:00
-      title: Cóctel
-      description: Aperitivo y fotos
-    - time: 17:00
-      title: Banquete
-    - time: 20:00
-      title: Baile y barra libre
-      description: Hasta que aguantéis
-venues:
-  ceremony:
-    name: Iglesia de San Francisco
-    address: Calle Mayor 1, 28001 Madrid
-    maps_url: https://maps.google.com/?q=Iglesia+de+San+Francisco+Madrid
-  reception:
-    name: Finca Los Olivos
-    address: Ctra. de la Sierra km 12, Madrid
-    maps_url: https://maps.google.com/?q=Finca+Los+Olivos+Madrid
-gallery:
-  enabled: true
-  title: Nosotros
-  images:
-    - image: /assets/img/images (4).jpeg
-      caption: Donde todo empezó
-    - image: /assets/img/images (3).jpeg
-      caption: Primer viaje juntos
-    - image: /assets/img/descarga (2).jpeg
-      caption: La pedida
-    - image: /assets/img/descarga (4).jpeg
-    - image: /assets/img/descarga (4)-1.jpeg
-    - image: /assets/img/descarga (3).jpeg
-dress_code:
-  enabled: true
-  title: Código de vestimenta
-  description: Etiqueta formal — luce tu mejor look
-  notes: Por favor, sin niños
-gifts:
-  enabled: true
-  title: Regalos
-  message: Vuestra presencia es el mejor regalo. Si aun así queréis contribuir a
-    nuestra luna de miel, os dejamos los datos.
-  bank_account: ES00 0000 0000 0000 0000 0000
-  bank_holder: Juan y Noelia
-  registry_label: Ver lista de bodas
-accommodation:
-  enabled: true
-  title: Dónde dormir
-  description: "Hemos pre-reservado habitaciones en estos hoteles:"
-  hotels:
-    - name: Hotel Plaza
-      description: 5 min en coche del lugar
-      url: https://example.com
-    - name: Hostal La Sierra
-      description: Opción económica, 10 min
-transport:
-  enabled: true
-  title: Cómo llegar
-  description: Habrá autobús gratuito desde el centro de Madrid hasta la finca,
-    ida y vuelta.
-  pickup_time: 12:00
-  pickup_location: Plaza de España, Madrid
-rsvp:
-  enabled: true
-  title: Confirma asistencia
-  description: Por favor, confírmanos antes del 1 de septiembre
-  deadline: 1 de septiembre de 2026
-  whatsapp_number: "+34600000000"
-  whatsapp_message: "¡Hola! Confirmo asistencia a la boda. Somos [número]
-    personas. Alergias/dietas: [si aplica]."
-  button_label: Confirmar por WhatsApp
-photo_upload:
-  enabled: true
-  title: Comparte tus fotos
-  description: Sube tus fotos del día a nuestro álbum compartido
-  url: https://photos.app.goo.gl/REEMPLAZAR
-  button_label: Subir fotos
 music:
   enabled: true
   file: /assets/audio/leberch-wedding-romantic-262606.mp3
   autoplay: false
+
+# Secciones ordenables. Añade, quita y reordena desde PagesCMS.
+sections:
+  - type: countdown
+    title: Cuenta atrás
+  - type: intro
+    title: Nuestra historia
+    body: Después de muchos años compartiendo viajes, risas y planes, queremos
+      celebrarlo con quienes nos habéis acompañado en el camino. Reservad el día —
+      os esperamos.
+  - type: schedule
+    title: El día
+    events:
+      - time: 13:00
+        title: Recepción
+        description: Bienvenida en los jardines
+      - time: 13:30
+        title: Ceremonia
+        description: Iglesia de San Francisco
+      - time: 15:00
+        title: Cóctel
+        description: Aperitivo y fotos
+      - time: 17:00
+        title: Banquete
+      - time: 20:00
+        title: Baile y barra libre
+        description: Hasta que aguantéis
+  - type: venues
+    title: Dónde
+    ceremony:
+      name: Iglesia de San Francisco
+      address: Calle Mayor 1, 28001 Madrid
+      maps_url: https://maps.google.com/?q=Iglesia+de+San+Francisco+Madrid
+    reception:
+      name: Finca Los Olivos
+      address: Ctra. de la Sierra km 12, Madrid
+      maps_url: https://maps.google.com/?q=Finca+Los+Olivos+Madrid
+  - type: gallery
+    title: Nosotros
+    images:
+      - image: /assets/img/images (4).jpeg
+        caption: Donde todo empezó
+      - image: /assets/img/images (3).jpeg
+        caption: Primer viaje juntos
+      - image: /assets/img/descarga (2).jpeg
+        caption: La pedida
+      - image: /assets/img/descarga (4).jpeg
+      - image: /assets/img/descarga (4)-1.jpeg
+      - image: /assets/img/descarga (3).jpeg
+  - type: dress_code
+    title: Código de vestimenta
+    description: Etiqueta formal — luce tu mejor look
+    notes: Por favor, sin niños
+  - type: gifts
+    title: Regalos
+    message: Vuestra presencia es el mejor regalo. Si aun así queréis contribuir a
+      nuestra luna de miel, os dejamos los datos.
+    bank_account: ES00 0000 0000 0000 0000 0000
+    bank_holder: Juan y Noelia
+    registry_label: Ver lista de bodas
+  - type: accommodation
+    title: Dónde dormir
+    description: "Hemos pre-reservado habitaciones en estos hoteles:"
+    hotels:
+      - name: Hotel Plaza
+        description: 5 min en coche del lugar
+        url: https://example.com
+      - name: Hostal La Sierra
+        description: Opción económica, 10 min
+  - type: transport
+    title: Cómo llegar
+    description: Habrá autobús gratuito desde el centro de Madrid hasta la finca,
+      ida y vuelta.
+    pickup_time: 12:00
+    pickup_location: Plaza de España, Madrid
+  - type: rsvp
+    title: Confirma asistencia
+    description: Por favor, confírmanos antes del 1 de septiembre
+    deadline: 1 de septiembre de 2026
+    whatsapp_number: "+34600000000"
+    whatsapp_message: "¡Hola! Confirmo asistencia a la boda. Somos [número]
+      personas. Alergias/dietas: [si aplica]."
+    button_label: Confirmar por WhatsApp
+  - type: photo_upload
+    title: Comparte tus fotos
+    description: Sube tus fotos del día a nuestro álbum compartido
+    url: https://photos.app.goo.gl/REEMPLAZAR
+    button_label: Subir fotos

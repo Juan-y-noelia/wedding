@@ -42,134 +42,133 @@
   </div>
 </header>
 
-<section class="countdown-section">
-  <h2>Cuenta atrás</h2>
-  <div id="countdown" data-target="{{ w.date.iso | date: '%Y-%m-%dT%H:%M:%S%z' }}">
-    <div><strong id="cd-days">--</strong><span>días</span></div>
-    <div><strong id="cd-hours">--</strong><span>horas</span></div>
-    <div><strong id="cd-mins">--</strong><span>min</span></div>
-    <div><strong id="cd-secs">--</strong><span>seg</span></div>
-  </div>
-</section>
+{% for s in w.sections %}
+  {% case s.type %}
 
-{% if w.intro.enabled %}
-<section class="intro">
-  <h2>{{ w.intro.title }}</h2>
-  <p>{{ w.intro.body }}</p>
-</section>
-{% endif %}
-
-{% if w.schedule.enabled %}
-<section class="schedule">
-  <h2>{{ w.schedule.title }}</h2>
-  <ol class="timeline">
-    {% for ev in w.schedule.events %}
-    <li>
-      {%- comment -%} ponytail: YAML 1.1 parsea "13:00" como sexagesimal (780). Si no contiene ':', recomponer. {%- endcomment -%}
-      <span class="time">{%- if ev.time contains ':' -%}{{ ev.time }}{%- else -%}{% assign h = ev.time | divided_by: 60 | floor %}{% assign m = ev.time | modulo: 60 | floor %}{% if h < 10 %}0{% endif %}{{ h }}:{% if m < 10 %}0{% endif %}{{ m }}{%- endif -%}</span>
-      <div>
-        <strong>{{ ev.title }}</strong>
-        {% if ev.description and ev.description != '' %}<p>{{ ev.description }}</p>{% endif %}
+  {% when 'countdown' %}
+    <section class="countdown-section">
+      <h2>{{ s.title }}</h2>
+      <div id="countdown" data-target="{{ w.date.iso | date: '%Y-%m-%dT%H:%M:%S%z' }}">
+        <div><strong id="cd-days">--</strong><span>días</span></div>
+        <div><strong id="cd-hours">--</strong><span>horas</span></div>
+        <div><strong id="cd-mins">--</strong><span>min</span></div>
+        <div><strong id="cd-secs">--</strong><span>seg</span></div>
       </div>
-    </li>
-    {% endfor %}
-  </ol>
-</section>
-{% endif %}
+    </section>
 
-<section class="venues">
-  <h2>Dónde</h2>
-  <div class="venues-grid">
-    <article>
-      <h3>Ceremonia</h3>
-      <p class="venue-name">{{ w.venues.ceremony.name }}</p>
-      <p>{{ w.venues.ceremony.address }}</p>
-      <a href="{{ w.venues.ceremony.maps_url }}" target="_blank" rel="noopener" class="btn">Ver en el mapa</a>
-    </article>
-    <article>
-      <h3>Celebración</h3>
-      <p class="venue-name">{{ w.venues.reception.name }}</p>
-      <p>{{ w.venues.reception.address }}</p>
-      <a href="{{ w.venues.reception.maps_url }}" target="_blank" rel="noopener" class="btn">Ver en el mapa</a>
-    </article>
-  </div>
-</section>
+  {% when 'intro' %}
+    <section class="intro">
+      <h2>{{ s.title }}</h2>
+      <p>{{ s.body }}</p>
+    </section>
 
-{% if w.gallery.enabled %}
-<section class="gallery">
-  <h2>{{ w.gallery.title }}</h2>
-  <div class="gallery-grid">
-    {% for img in w.gallery.images %}
-    <figure>
-      <img src="{{ img.image | relative_url }}" alt="{{ img.caption }}" loading="lazy">
-      {% if img.caption and img.caption != '' %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
-    </figure>
-    {% endfor %}
-  </div>
-</section>
-{% endif %}
+  {% when 'schedule' %}
+    <section class="schedule">
+      <h2>{{ s.title }}</h2>
+      <ol class="timeline">
+        {% for ev in s.events %}
+        <li>
+          {%- comment -%} ponytail: YAML 1.1 parsea "13:00" como sexagesimal (780). Si no contiene ':', recomponer. {%- endcomment -%}
+          <span class="time">{%- if ev.time contains ':' -%}{{ ev.time }}{%- else -%}{% assign h = ev.time | divided_by: 60 | floor %}{% assign m = ev.time | modulo: 60 | floor %}{% if h < 10 %}0{% endif %}{{ h }}:{% if m < 10 %}0{% endif %}{{ m }}{%- endif -%}</span>
+          <div>
+            <strong>{{ ev.title }}</strong>
+            {% if ev.description and ev.description != '' %}<p>{{ ev.description }}</p>{% endif %}
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
 
-{% if w.dress_code.enabled %}
-<section class="dress-code">
-  <h2>{{ w.dress_code.title }}</h2>
-  <p class="big">{{ w.dress_code.description }}</p>
-  {% if w.dress_code.notes and w.dress_code.notes != '' %}<p class="small">{{ w.dress_code.notes }}</p>{% endif %}
-</section>
-{% endif %}
+  {% when 'venues' %}
+    <section class="venues">
+      <h2>{{ s.title }}</h2>
+      <div class="venues-grid">
+        <article>
+          <h3>Ceremonia</h3>
+          <p class="venue-name">{{ s.ceremony.name }}</p>
+          <p>{{ s.ceremony.address }}</p>
+          <a href="{{ s.ceremony.maps_url }}" target="_blank" rel="noopener" class="btn">Ver en el mapa</a>
+        </article>
+        <article>
+          <h3>Celebración</h3>
+          <p class="venue-name">{{ s.reception.name }}</p>
+          <p>{{ s.reception.address }}</p>
+          <a href="{{ s.reception.maps_url }}" target="_blank" rel="noopener" class="btn">Ver en el mapa</a>
+        </article>
+      </div>
+    </section>
 
-{% if w.gifts.enabled %}
-<section class="gifts">
-  <h2>{{ w.gifts.title }}</h2>
-  <p>{{ w.gifts.message }}</p>
-  <p class="bank"><code>{{ w.gifts.bank_account }}</code><br><small>{{ w.gifts.bank_holder }}</small></p>
-  {% if w.gifts.registry_url and w.gifts.registry_url != '' %}
-  <a href="{{ w.gifts.registry_url }}" target="_blank" rel="noopener" class="btn">{{ w.gifts.registry_label }}</a>
-  {% endif %}
-</section>
-{% endif %}
+  {% when 'gallery' %}
+    <section class="gallery">
+      <h2>{{ s.title }}</h2>
+      <div class="gallery-grid">
+        {% for img in s.images %}
+        <figure>
+          <img src="{{ img.image | relative_url }}" alt="{{ img.caption }}" loading="lazy">
+          {% if img.caption and img.caption != '' %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
+        </figure>
+        {% endfor %}
+      </div>
+    </section>
 
-{% if w.accommodation.enabled %}
-<section class="accommodation">
-  <h2>{{ w.accommodation.title }}</h2>
-  <p>{{ w.accommodation.description }}</p>
-  <ul class="hotels">
-    {% for h in w.accommodation.hotels %}
-    <li>
-      {% if h.url and h.url != '' %}<a href="{{ h.url }}" target="_blank" rel="noopener"><strong>{{ h.name }}</strong></a>{% else %}<strong>{{ h.name }}</strong>{% endif %}
-      <span>{{ h.description }}</span>
-    </li>
-    {% endfor %}
-  </ul>
-</section>
-{% endif %}
+  {% when 'dress_code' %}
+    <section class="dress-code">
+      <h2>{{ s.title }}</h2>
+      <p class="big">{{ s.description }}</p>
+      {% if s.notes and s.notes != '' %}<p class="small">{{ s.notes }}</p>{% endif %}
+    </section>
 
-{% if w.transport.enabled %}
-<section class="transport">
-  <h2>{{ w.transport.title }}</h2>
-  <p>{{ w.transport.description }}</p>
-  <p><strong>Salida:</strong> {{ w.transport.pickup_time }} — {{ w.transport.pickup_location }}</p>
-</section>
-{% endif %}
+  {% when 'gifts' %}
+    <section class="gifts">
+      <h2>{{ s.title }}</h2>
+      <p>{{ s.message }}</p>
+      <p class="bank"><code>{{ s.bank_account }}</code><br><small>{{ s.bank_holder }}</small></p>
+      {% if s.registry_url and s.registry_url != '' %}
+      <a href="{{ s.registry_url }}" target="_blank" rel="noopener" class="btn">{{ s.registry_label }}</a>
+      {% endif %}
+    </section>
 
-{% if w.rsvp.enabled %}
-<section class="rsvp">
-  <h2>{{ w.rsvp.title }}</h2>
-  <p>{{ w.rsvp.description }}</p>
-  {% if w.rsvp.deadline and w.rsvp.deadline != '' %}<p class="deadline">Antes del <strong>{{ w.rsvp.deadline }}</strong></p>{% endif %}
-  <a id="rsvp-link"
-     href="https://wa.me/{{ w.rsvp.whatsapp_number | replace: '+', '' | replace: ' ', '' }}?text={{ w.rsvp.whatsapp_message | url_encode }}"
-     target="_blank" rel="noopener"
-     class="btn btn-primary">{{ w.rsvp.button_label }}</a>
-</section>
-{% endif %}
+  {% when 'accommodation' %}
+    <section class="accommodation">
+      <h2>{{ s.title }}</h2>
+      <p>{{ s.description }}</p>
+      <ul class="hotels">
+        {% for h in s.hotels %}
+        <li>
+          {% if h.url and h.url != '' %}<a href="{{ h.url }}" target="_blank" rel="noopener"><strong>{{ h.name }}</strong></a>{% else %}<strong>{{ h.name }}</strong>{% endif %}
+          <span>{{ h.description }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
 
-{% if w.photo_upload.enabled %}
-<section class="photo-upload">
-  <h2>{{ w.photo_upload.title }}</h2>
-  <p>{{ w.photo_upload.description }}</p>
-  <a href="{{ w.photo_upload.url }}" target="_blank" rel="noopener" class="btn">{{ w.photo_upload.button_label }}</a>
-</section>
-{% endif %}
+  {% when 'transport' %}
+    <section class="transport">
+      <h2>{{ s.title }}</h2>
+      <p>{{ s.description }}</p>
+      <p><strong>Salida:</strong> {{ s.pickup_time }} — {{ s.pickup_location }}</p>
+    </section>
+
+  {% when 'rsvp' %}
+    <section class="rsvp">
+      <h2>{{ s.title }}</h2>
+      <p>{{ s.description }}</p>
+      {% if s.deadline and s.deadline != '' %}<p class="deadline">Antes del <strong>{{ s.deadline }}</strong></p>{% endif %}
+      <a id="rsvp-link"
+         href="https://wa.me/{{ s.whatsapp_number | replace: '+', '' | replace: ' ', '' }}?text={{ s.whatsapp_message | url_encode }}"
+         target="_blank" rel="noopener"
+         class="btn btn-primary">{{ s.button_label }}</a>
+    </section>
+
+  {% when 'photo_upload' %}
+    <section class="photo-upload">
+      <h2>{{ s.title }}</h2>
+      <p>{{ s.description }}</p>
+      <a href="{{ s.url }}" target="_blank" rel="noopener" class="btn">{{ s.button_label }}</a>
+    </section>
+
+  {% endcase %}
+{% endfor %}
 
 <footer>
   <p class="hashtag">{{ w.couple.hashtag }}</p>
