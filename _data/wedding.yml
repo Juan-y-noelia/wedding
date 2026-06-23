@@ -31,16 +31,8 @@ sections:
       - time: 13:30
         title: Ceremonia
         description: Iglesia de San Francisco
-      - time: 15:00
-        title: Cóctel
-        description: Aperitivo y fotos
-      - time: 17:00
-        title: Banquete
-      - time: 20:00
-        title: Baile y barra libre
-        description: Hasta que aguantéis
   - type: venues
-    title: Dónde
+    title: ¿Dónde ?
     ceremony:
       name: Iglesia  de San Bartolomé
       maps_url: https://maps.app.goo.gl/YvzvEeUkb1caUfd38
