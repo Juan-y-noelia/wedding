@@ -35,8 +35,8 @@
     const iconOff = btn.querySelector('.icon-off');
     const setPlaying = (on) => {
       btn.classList.toggle('playing', on);
-      iconOn.hidden = !on;
-      iconOff.hidden = on;
+      iconOn.style.display = on ? '' : 'none';
+      iconOff.style.display = on ? 'none' : '';
       btn.setAttribute('aria-label', on ? 'Silenciar música' : 'Reproducir música');
     };
     audio.addEventListener('play', () => setPlaying(true));
