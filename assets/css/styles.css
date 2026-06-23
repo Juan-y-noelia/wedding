@@ -76,11 +76,13 @@ section:nth-of-type(even) > * { max-width: var(--max); margin-left: auto; margin
 }
 .hero-inner { max-width: 600px; position: relative; z-index: 1; }
 .hero-greeting {
-  text-transform: uppercase;
-  letter-spacing: 0.4em;
-  font-size: 0.75rem;
-  color: var(--muted);
-  margin-bottom: 2rem;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--ink);
+  line-height: 1.6;
+  max-width: 480px;
+  margin: 0 auto 2rem;
 }
 .hero-names {
   font-family: var(--serif);
