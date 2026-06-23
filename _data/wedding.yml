@@ -38,16 +38,6 @@ sections:
         caption: Iglesia de San Bartolomé
       - image: /assets/img/ChatGPT Image 28 abr 2026, 18_55_21.png
         caption: La Finca de Vandelvira
-  - type: accommodation
-    title: ¿Dónde dormir?
-    description: Os dejamos algunas opciones
-    hotels:
-      - name: Hotel Condestable Iranzo
-        description: A menos de 2 minutos a pie, de donde os dejará el autobús
-        url: https://www.tripadvisor.es/Hotel_Review-g315916-d273920-Reviews-Hotel_Condestable_Iranzo-Jaen_Province_of_Jaen_Andalucia.html
-      - name: Hostal Xauen
-        description: En pleno centro de Jaén
-        url: https://www.booking.com/hotel/es/xauen-jaen.es.html?aid=311090&label=xauen-jaen-TFuEE0xTOUgBDml0X3a3CwS261323010636%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-2197585230%3Alp9259149%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YcGt_tphEo8pawEozW2KQ80&sid=d000feeb63bd04e11cf2faa767972e5a&dest_id=-386068&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1782229915&srpvid=ba866f895e6503ec&type=total&ucfs=1&
   - type: transport
     title: ¿Cómo llegar a la celebración?
     description: >
@@ -58,6 +48,16 @@ sections:
     pickup_time: Cuando termine la ceremonia
     pickup_location: En cuanto nos confirmen la empresa os diremos donde os recogerá
       para ir a la finca
+  - type: accommodation
+    title: ¿Dónde dormir?
+    description: Os dejamos algunas opciones
+    hotels:
+      - name: Hotel Condestable Iranzo
+        description: A menos de 2 minutos a pie, de donde os dejará el autobús
+        url: https://www.tripadvisor.es/Hotel_Review-g315916-d273920-Reviews-Hotel_Condestable_Iranzo-Jaen_Province_of_Jaen_Andalucia.html
+      - name: Hostal Xauen
+        description: En pleno centro de Jaén
+        url: https://www.booking.com/hotel/es/xauen-jaen.es.html?aid=311090&label=xauen-jaen-TFuEE0xTOUgBDml0X3a3CwS261323010636%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-2197585230%3Alp9259149%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YcGt_tphEo8pawEozW2KQ80&sid=d000feeb63bd04e11cf2faa767972e5a&dest_id=-386068&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1782229915&srpvid=ba866f895e6503ec&type=total&ucfs=1&
   - type: rsvp
     title: Confirma asistencia
     description: Por favor, confírmanos lo antes posible
