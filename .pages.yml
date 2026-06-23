@@ -2,8 +2,16 @@
 # Toda la invitación se controla desde un único archivo: _data/wedding.yml
 
 media:
-  input: assets/img
-  output: /assets/img
+  - name: images
+    label: Imágenes
+    input: assets/img
+    output: /assets/img
+    categories: [image]
+  - name: audio
+    label: Audio
+    input: assets/audio
+    output: /assets/audio
+    extensions: [mp3, ogg, m4a, wav]
 
 content:
   - name: wedding
@@ -32,7 +40,11 @@ content:
         fields:
           - { name: greeting, label: Saludo, type: string }
           - { name: subtitle, label: Subtítulo, type: string }
-          - { name: background_image, label: Imagen de fondo (opcional), type: image }
+          - name: background_image
+            label: Imagen de fondo (opcional)
+            type: image
+            options:
+              media: images
 
       - name: intro
         label: Introducción
@@ -87,7 +99,11 @@ content:
             type: object
             list: true
             fields:
-              - { name: image, label: Imagen, type: image }
+              - name: image
+                label: Imagen
+                type: image
+                options:
+                  media: images
               - { name: caption, label: Pie de foto, type: string }
 
       - name: dress_code
@@ -164,5 +180,10 @@ content:
         type: object
         fields:
           - { name: enabled, label: Mostrar reproductor, type: boolean }
-          - { name: file, label: "Ruta del MP3 (p.ej. /assets/audio/song.mp3)", type: string }
+          - name: file
+            label: Archivo de música (MP3)
+            type: file
+            options:
+              media: audio
+              extensions: [mp3, ogg, m4a, wav]
           - { name: autoplay, label: Reproducir automáticamente, type: boolean }
