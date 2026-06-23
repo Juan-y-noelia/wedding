@@ -83,3 +83,8 @@ sections:
     description: Comparte tus fotos .Sube tus fotos del día a nuestro álbum compartido
     url: https://photos.app.goo.gl/REEMPLAZAR
     button_label: Subir fotos
+  - type: rsvp
+    title: Tenéis alguna petición o mensaje especial para los novios...
+    deadline: 10 de julio de 2026
+    whatsapp_number: "+34680654055"
+    button_label: Enviar
