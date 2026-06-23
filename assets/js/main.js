@@ -31,8 +31,12 @@
   const audio = document.getElementById('bg-music');
   const btn = document.getElementById('music-toggle');
   if (audio && btn) {
+    const iconOn = btn.querySelector('.icon-on');
+    const iconOff = btn.querySelector('.icon-off');
     const setPlaying = (on) => {
       btn.classList.toggle('playing', on);
+      iconOn.hidden = !on;
+      iconOff.hidden = on;
       btn.setAttribute('aria-label', on ? 'Silenciar música' : 'Reproducir música');
     };
     audio.addEventListener('play', () => setPlaying(true));

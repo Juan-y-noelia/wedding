@@ -326,9 +326,6 @@ section:nth-of-type(even) > * { max-width: var(--max); margin-left: auto; margin
 .music-toggle:hover { transform: scale(1.1); }
 .music-toggle.playing { background: var(--olive); }
 .music-toggle svg { width: 22px; height: 22px; }
-.music-toggle .icon-on { display: none; }
-.music-toggle.playing .icon-off { display: none; }
-.music-toggle.playing .icon-on { display: block; }
 
 /* ===== Footer ===== */
 footer {
