@@ -96,7 +96,7 @@
   <div class="gallery-grid">
     {% for img in w.gallery.images %}
     <figure>
-      <img src="{{ img.image }}" alt="{{ img.caption }}" loading="lazy">
+      <img src="{{ img.image | relative_url }}" alt="{{ img.caption }}" loading="lazy">
       {% if img.caption != '' %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
     </figure>
     {% endfor %}
