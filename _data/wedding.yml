@@ -24,13 +24,6 @@ sections:
   - type: schedule
     title: El día Queremos invitaros a formar parte de uno de los días más
       importantes de nuestras vidas. .
-    events:
-      - time: "20"
-        title: Recepción
-        description: Bienvenida en los jardines
-      - time: 13:30
-        title: Ceremonia
-        description: Iglesia de San Francisco
   - type: venues
     title: ¿Dónde ?
     ceremony:
@@ -41,15 +34,10 @@ sections:
       maps_url: https://maps.app.goo.gl/kXEEabyTAmGujRtV7
   - type: gallery
     images:
-      - image: /assets/img/images (4).jpeg
-        caption: Donde todo empezó
-      - image: /assets/img/images (3).jpeg
-        caption: Primer viaje juntos
-      - image: /assets/img/descarga (2).jpeg
-        caption: La pedida
-      - image: /assets/img/descarga (4).jpeg
-      - image: /assets/img/descarga (4)-1.jpeg
-      - image: /assets/img/descarga (3).jpeg
+      - image: /assets/img/Gemini_Generated_Image_agmzccagmzccagmz.png
+        caption: Iglesia de San Bartolomé
+      - image: /assets/img/ChatGPT Image 28 abr 2026, 18_55_21.png
+        caption: La Finca de Vandelvira
   - type: accommodation
     title: ¿Dónde dormir?
     description: Os dejamos algunas opciones
