@@ -1,135 +1,106 @@
-# Todo el contenido editable de la invitación vive en este archivo.
-# PagesCMS lo edita con formulario; tú nunca tocas YAML directamente.
-
 couple:
   name1: Juan
   name2: Noelia
   hashtag: "#JuanYNoelia2026"
-
 date:
-  # ISO 8601 con zona horaria — alimenta la cuenta atrás
-  iso: "2026-09-27T14:30:00+02:00"
-  display: "27 de septiembre de 2026"
-
+  iso: 2026-07-25T20:00:00+02:00
+  display: 25 de julio de 2026
 hero:
-  greeting: "Nos casamos"
-  subtitle: "Y queremos que estés con nosotros"
-  background_image: "https://picsum.photos/seed/brightbloom/1600/1000"  # opcional, deja vacío para usar el gradiente
-
+  greeting: Nos casamos
+  subtitle: Y queremos que estés con nosotros
+  background_image: /assets/img/istockphoto-1368004438-1024x1024.jpg
 intro:
   enabled: true
-  title: "Nuestra historia"
-  body: >-
-    Después de muchos años compartiendo viajes, risas y planes,
-    queremos celebrarlo con quienes nos habéis acompañado en el camino.
-    Reservad el día — os esperamos.
-
+  title: Nuestra historia
+  body: Después de muchos años compartiendo viajes, risas y planes, queremos
+    celebrarlo con quienes nos habéis acompañado en el camino. Reservad el día —
+    os esperamos.
 schedule:
   enabled: true
-  title: "El día"
+  title: El día
   events:
-    - time: "13:00"
-      title: "Recepción"
-      description: "Bienvenida en los jardines"
-    - time: "13:30"
-      title: "Ceremonia"
-      description: "Iglesia de San Francisco"
-    - time: "15:00"
-      title: "Cóctel"
-      description: "Aperitivo y fotos"
-    - time: "17:00"
-      title: "Banquete"
-      description: ""
-    - time: "20:00"
-      title: "Baile y barra libre"
-      description: "Hasta que aguantéis"
-
+    - time: 13:00
+      title: Recepción
+      description: Bienvenida en los jardines
+    - time: 13:30
+      title: Ceremonia
+      description: Iglesia de San Francisco
+    - time: 15:00
+      title: Cóctel
+      description: Aperitivo y fotos
+    - time: 17:00
+      title: Banquete
+    - time: 20:00
+      title: Baile y barra libre
+      description: Hasta que aguantéis
 venues:
   ceremony:
-    name: "Iglesia de San Francisco"
-    address: "Calle Mayor 1, 28001 Madrid"
-    maps_url: "https://maps.google.com/?q=Iglesia+de+San+Francisco+Madrid"
+    name: Iglesia de San Francisco
+    address: Calle Mayor 1, 28001 Madrid
+    maps_url: https://maps.google.com/?q=Iglesia+de+San+Francisco+Madrid
   reception:
-    name: "Finca Los Olivos"
-    address: "Ctra. de la Sierra km 12, Madrid"
-    maps_url: "https://maps.google.com/?q=Finca+Los+Olivos+Madrid"
-
+    name: Finca Los Olivos
+    address: Ctra. de la Sierra km 12, Madrid
+    maps_url: https://maps.google.com/?q=Finca+Los+Olivos+Madrid
 gallery:
   enabled: true
-  title: "Nosotros"
-  # Sube imágenes a /assets/img/ y referéncialas aquí.
+  title: Nosotros
   images:
-    - image: "https://picsum.photos/seed/wedding1/600/800"
-      caption: "Donde todo empezó"
-    - image: "https://picsum.photos/seed/wedding2/600/800"
-      caption: "Primer viaje juntos"
-    - image: "https://picsum.photos/seed/wedding3/600/800"
-      caption: "La pedida"
-    - image: "https://picsum.photos/seed/wedding4/600/800"
-      caption: ""
-    - image: "https://picsum.photos/seed/wedding5/600/800"
-      caption: ""
-    - image: "https://picsum.photos/seed/wedding6/600/800"
-      caption: ""
-
+    - image: /assets/img/images (4).jpeg
+      caption: Donde todo empezó
+    - image: /assets/img/images (3).jpeg
+      caption: Primer viaje juntos
+    - image: /assets/img/descarga (2).jpeg
+      caption: La pedida
+    - image: /assets/img/descarga (4).jpeg
+    - image: /assets/img/descarga (4)-1.jpeg
+    - image: /assets/img/descarga (3).jpeg
 dress_code:
   enabled: true
-  title: "Código de vestimenta"
-  description: "Etiqueta formal — luce tu mejor look"
-  notes: "Por favor, sin niños"
-
+  title: Código de vestimenta
+  description: Etiqueta formal — luce tu mejor look
+  notes: Por favor, sin niños
 gifts:
   enabled: true
-  title: "Regalos"
-  message: >-
-    Vuestra presencia es el mejor regalo. Si aun así queréis contribuir
-    a nuestra luna de miel, os dejamos los datos.
-  bank_account: "ES00 0000 0000 0000 0000 0000"
-  bank_holder: "Juan y Noelia"
-  registry_url: ""  # opcional, link a lista de bodas externa
-  registry_label: "Ver lista de bodas"
-
+  title: Regalos
+  message: Vuestra presencia es el mejor regalo. Si aun así queréis contribuir a
+    nuestra luna de miel, os dejamos los datos.
+  bank_account: ES00 0000 0000 0000 0000 0000
+  bank_holder: Juan y Noelia
+  registry_label: Ver lista de bodas
 accommodation:
   enabled: true
-  title: "Dónde dormir"
+  title: Dónde dormir
   description: "Hemos pre-reservado habitaciones en estos hoteles:"
   hotels:
-    - name: "Hotel Plaza"
-      description: "5 min en coche del lugar"
-      url: "https://example.com"
-    - name: "Hostal La Sierra"
-      description: "Opción económica, 10 min"
-      url: ""
-
+    - name: Hotel Plaza
+      description: 5 min en coche del lugar
+      url: https://example.com
+    - name: Hostal La Sierra
+      description: Opción económica, 10 min
 transport:
   enabled: true
-  title: "Cómo llegar"
-  description: >-
-    Habrá autobús gratuito desde el centro de Madrid hasta la finca,
+  title: Cómo llegar
+  description: Habrá autobús gratuito desde el centro de Madrid hasta la finca,
     ida y vuelta.
-  pickup_time: "12:00"
-  pickup_location: "Plaza de España, Madrid"
-
+  pickup_time: 12:00
+  pickup_location: Plaza de España, Madrid
 rsvp:
   enabled: true
-  title: "Confirma asistencia"
-  description: "Por favor, confírmanos antes del 1 de septiembre"
-  deadline: "1 de septiembre de 2026"
-  # ponytail: WhatsApp con mensaje pre-rellenado. Sin backend, sin Formspree, sin email.
+  title: Confirma asistencia
+  description: Por favor, confírmanos antes del 1 de septiembre
+  deadline: 1 de septiembre de 2026
   whatsapp_number: "+34600000000"
-  whatsapp_message: "¡Hola! Confirmo asistencia a la boda. Somos [número] personas. Alergias/dietas: [si aplica]."
-  button_label: "Confirmar por WhatsApp"
-
+  whatsapp_message: "¡Hola! Confirmo asistencia a la boda. Somos [número]
+    personas. Alergias/dietas: [si aplica]."
+  button_label: Confirmar por WhatsApp
 photo_upload:
   enabled: true
-  title: "Comparte tus fotos"
-  description: "Sube tus fotos del día a nuestro álbum compartido"
-  # ponytail: link a Google Photos compartido. Si quieres subida nativa, sustituir por widget de Cloudinary.
-  url: "https://photos.app.goo.gl/REEMPLAZAR"
-  button_label: "Subir fotos"
-
+  title: Comparte tus fotos
+  description: Sube tus fotos del día a nuestro álbum compartido
+  url: https://photos.app.goo.gl/REEMPLAZAR
+  button_label: Subir fotos
 music:
   enabled: true
-  # ponytail: pon el MP3 en /assets/audio/ y referencia aquí. Sin librerías.
-  file: "/assets/audio/background.mp3"
+  file: /assets/audio/background.mp3
   autoplay: false
