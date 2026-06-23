@@ -28,7 +28,7 @@
 <audio id="bg-music" src="{{ w.music.file | relative_url }}" loop preload="metadata"></audio>
 {% endif %}
 
-<header class="hero" {% if w.hero.background_image != blank %}style="background-image: url('{{ w.hero.background_image | relative_url }}')"{% endif %}>
+<header class="hero" {% if w.hero.background_image and w.hero.background_image != '' %}style="background-image: url('{{ w.hero.background_image | relative_url }}')"{% endif %}>
   <div class="hero-inner">
     <p class="hero-greeting">{{ w.hero.greeting }}</p>
     <h1 class="hero-names">
@@ -69,7 +69,7 @@
       <span class="time">{%- if ev.time contains ':' -%}{{ ev.time }}{%- else -%}{% assign h = ev.time | divided_by: 60 | floor %}{% assign m = ev.time | modulo: 60 | floor %}{% if h < 10 %}0{% endif %}{{ h }}:{% if m < 10 %}0{% endif %}{{ m }}{%- endif -%}</span>
       <div>
         <strong>{{ ev.title }}</strong>
-        {% if ev.description != blank %}<p>{{ ev.description }}</p>{% endif %}
+        {% if ev.description and ev.description != '' %}<p>{{ ev.description }}</p>{% endif %}
       </div>
     </li>
     {% endfor %}
@@ -102,7 +102,7 @@
     {% for img in w.gallery.images %}
     <figure>
       <img src="{{ img.image | relative_url }}" alt="{{ img.caption }}" loading="lazy">
-      {% if img.caption != blank %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
+      {% if img.caption and img.caption != '' %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
     </figure>
     {% endfor %}
   </div>
@@ -113,7 +113,7 @@
 <section class="dress-code">
   <h2>{{ w.dress_code.title }}</h2>
   <p class="big">{{ w.dress_code.description }}</p>
-  {% if w.dress_code.notes != blank %}<p class="small">{{ w.dress_code.notes }}</p>{% endif %}
+  {% if w.dress_code.notes and w.dress_code.notes != '' %}<p class="small">{{ w.dress_code.notes }}</p>{% endif %}
 </section>
 {% endif %}
 
@@ -122,7 +122,7 @@
   <h2>{{ w.gifts.title }}</h2>
   <p>{{ w.gifts.message }}</p>
   <p class="bank"><code>{{ w.gifts.bank_account }}</code><br><small>{{ w.gifts.bank_holder }}</small></p>
-  {% if w.gifts.registry_url != blank %}
+  {% if w.gifts.registry_url and w.gifts.registry_url != '' %}
   <a href="{{ w.gifts.registry_url }}" target="_blank" rel="noopener" class="btn">{{ w.gifts.registry_label }}</a>
   {% endif %}
 </section>
@@ -135,7 +135,7 @@
   <ul class="hotels">
     {% for h in w.accommodation.hotels %}
     <li>
-      {% if h.url != blank %}<a href="{{ h.url }}" target="_blank" rel="noopener"><strong>{{ h.name }}</strong></a>{% else %}<strong>{{ h.name }}</strong>{% endif %}
+      {% if h.url and h.url != '' %}<a href="{{ h.url }}" target="_blank" rel="noopener"><strong>{{ h.name }}</strong></a>{% else %}<strong>{{ h.name }}</strong>{% endif %}
       <span>{{ h.description }}</span>
     </li>
     {% endfor %}
