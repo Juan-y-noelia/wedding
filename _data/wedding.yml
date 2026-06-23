@@ -78,13 +78,13 @@ sections:
       - name: Hostal Xauen
         description: En pleno centro de Jaén
         url: https://www.booking.com/hotel/es/xauen-jaen.es.html?aid=311090&label=xauen-jaen-TFuEE0xTOUgBDml0X3a3CwS261323010636%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-2197585230%3Alp9259149%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YcGt_tphEo8pawEozW2KQ80&sid=d000feeb63bd04e11cf2faa767972e5a&dest_id=-386068&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1782229915&srpvid=ba866f895e6503ec&type=total&ucfs=1&
-  - type: photo_upload
-    title: " Poneros guapos ,de lo demás nos encargamos nosotros. Os esperamos."
-    description: Comparte tus fotos .Sube tus fotos del día a nuestro álbum compartido
-    url: https://photos.app.goo.gl/REEMPLAZAR
-    button_label: Subir fotos
   - type: rsvp
     title: Tenéis alguna petición o mensaje especial para los novios...
     deadline: 10 de julio de 2026
     whatsapp_number: "+34680654055"
     button_label: Enviar
+  - type: photo_upload
+    title: " Poneros guapos ,de lo demás nos encargamos nosotros. Os esperamos."
+    description: Comparte tus fotos .Sube tus fotos del día a nuestro álbum compartido
+    url: https://photos.app.goo.gl/REEMPLAZAR
+    button_label: Subir fotos
