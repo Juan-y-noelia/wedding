@@ -8,9 +8,6 @@ date:
 hero:
   greeting: Tras 8 años, 6 meses y 5 días, hay momentos en la vida que merecen ser
     celebrados con el corazón abierto, rodeados de quienes nos quieren.
-  subtitle: Queremos invitaros a formar parte de uno de los días más importantes
-    de nuestras vidas. Una nueva etapa, con la que soñamos, y que nos hace mucha
-    ilusión compartir con vosotros.
   background_image: /assets/img/ChatGPT Image 12 jun 2026, 12_25_48.png
 music:
   enabled: true
@@ -20,11 +17,13 @@ sections:
     title: Cuenta atrás
   - type: intro
     title: Nuestra historia
-    body: Después de muchos años compartiendo viajes, risas y planes, queremos
-      celebrarlo con quienes nos habéis acompañado en el camino. Poneros guapos
-      ,de lo demás nos encargamos nosotros. Os esperamos.
+    body: "Después de muchos años creando una vida juntos. Empezamos una nueva
+      etapa, con la que soñamos, y que nos hace mucha ilusión compartir con
+      vosotros queremos celebrarlo con quienes nos habéis acompañado en el
+      camino. "
   - type: schedule
-    title: El día
+    title: El día Queremos invitaros a formar parte de uno de los días más
+      importantes de nuestras vidas. .
     events:
       - time: "20"
         title: Recepción
@@ -84,7 +83,8 @@ sections:
       personas. Alergias/dietas: [si aplica]."
     button_label: Confirmar por WhatsApp
   - type: photo_upload
-    title: Comparte tus fotos
+    title: Comparte tus fotos Poneros guapos ,de lo demás nos encargamos nosotros.
+      Os esperamos.
     description: Sube tus fotos del día a nuestro álbum compartido
     url: https://photos.app.goo.gl/REEMPLAZAR
     button_label: Subir fotos
