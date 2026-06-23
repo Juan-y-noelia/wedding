@@ -62,15 +62,14 @@ sections:
         url: https://www.booking.com/hotel/es/xauen-jaen.es.html?aid=311090&label=xauen-jaen-TFuEE0xTOUgBDml0X3a3CwS261323010636%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-2197585230%3Alp9259149%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YcGt_tphEo8pawEozW2KQ80&sid=d000feeb63bd04e11cf2faa767972e5a&dest_id=-386068&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1782229915&srpvid=ba866f895e6503ec&type=total&ucfs=1&
   - type: transport
     title: ¿Cómo llegar a la celebración?
-    description: >-
+    description: >
       Habrá autobús gratuito desde la Iglesia  hasta la finca, ida y vuelta.
 
       Os rogamos que nos confirméis si queréis utilizar el servicio  de
       autobús. 
-
-      Os diremos donde os recogerá para ir a la finca
     pickup_time: Cuando termine la ceremonia
-    pickup_location: Plaza de España, Madrid
+    pickup_location: En cuanto nos confirmen la empresa os diremos donde os recogerá
+      para ir a la finca
   - type: rsvp
     title: Confirma asistencia
     description: Por favor, confírmanos antes del 1 de septiembre
