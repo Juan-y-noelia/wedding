@@ -44,11 +44,10 @@ sections:
     title: Dónde
     ceremony:
       name: Iglesia  de San Bartolomé
-      maps_url: google.com/maps/place/Iglesia+de+San+Bartolomé/@37.7680059,-3.7911946,17z/data=!3m2!4b1!5s0xd6dd77322e83611:0x9fc002b94844dfc7!4m6!3m5!1s0xd6dd77321308c19:0xfae9cb165d29da74!8m2!3d37.7680059!4d-3.7911946!16s%2Fg%2F122dycc7?entry=tts&g_ep=EgoyMDI2MDYxMy4wIPu8ASoASAFQAw%3D%3D&skid=113e30c9-1ab5-4697-aac9-30e9400c2e7e
+      maps_url: https://maps.app.goo.gl/YvzvEeUkb1caUfd38
     reception:
-      name: Finca Los Olivos
-      address: Ctra. de la Sierra km 12, Madrid
-      maps_url: https://maps.google.com/?q=Finca+Los+Olivos+Madrid
+      name: La Finca de Vandelvira (Antiguo Cortijo Gil de Olid)
+      maps_url: https://maps.app.goo.gl/kXEEabyTAmGujRtV7
   - type: gallery
     title: Nosotros
     images:
