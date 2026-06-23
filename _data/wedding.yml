@@ -1,10 +1,9 @@
-# Configuración fija (siempre presente, posiciones fijas)
 couple:
-  name1: Juan
-  name2: Noelia
-  hashtag: "#JuanYNoelia2026"
+  name1: Noelia
+  name2: Juan
+  hashtag: "#NoeyJuan25"
 date:
-  iso: 2026-07-25T20:00:00+02:00
+  iso: "20"
   display: 25 de julio de 2026
 hero:
   greeting: Nos casamos
@@ -14,16 +13,14 @@ music:
   enabled: true
   file: /assets/audio/leberch-wedding-romantic-262606.mp3
   autoplay: false
-
-# Secciones ordenables. Añade, quita y reordena desde PagesCMS.
 sections:
   - type: countdown
     title: Cuenta atrás
   - type: intro
     title: Nuestra historia
     body: Después de muchos años compartiendo viajes, risas y planes, queremos
-      celebrarlo con quienes nos habéis acompañado en el camino. Reservad el día —
-      os esperamos.
+      celebrarlo con quienes nos habéis acompañado en el camino. Reservad el día
+      — os esperamos.
   - type: schedule
     title: El día
     events:
