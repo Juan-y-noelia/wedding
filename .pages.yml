@@ -31,7 +31,12 @@ content:
         label: Fecha
         type: object
         fields:
-          - { name: iso, label: "Fecha y hora (ISO, p.ej. 2026-09-27T14:30:00+02:00)", type: string }
+          - name: iso
+            label: "Fecha y hora del evento"
+            type: date
+            options:
+              time: true
+              format: "yyyy-MM-dd'T'HH:mm:ssxxx"
           - { name: display, label: "Fecha visible (texto)", type: string }
 
       - name: hero
