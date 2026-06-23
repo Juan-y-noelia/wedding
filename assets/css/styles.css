@@ -324,8 +324,7 @@ section:nth-of-type(even) > * { max-width: var(--max); margin-left: auto; margin
   transition: transform 0.2s;
 }
 .music-toggle:hover { transform: scale(1.1); }
-.music-toggle.playing { animation: spin 4s linear infinite; }
-@keyframes spin { to { transform: rotate(360deg); } }
+.music-toggle.playing { background: var(--olive); }
 
 /* ===== Footer ===== */
 footer {
