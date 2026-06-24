@@ -31,6 +31,9 @@ sections:
       maps_url: https://maps.app.goo.gl/YvzvEeUkb1caUfd38
     reception:
       name: La Finca de Vandelvira (Antiguo Cortijo Gil de Olid)
+      address: A-316 (Autovía del Olivar) dirección a Úbeda/Baeza Salida 20-Puente del
+        Obispo Sur En la rotonda  tomar la primera salida  Seguir recto y en la
+        primera girar a la derecha  Dirección (Antiguo Cortijo Gil de Olid)
       maps_url: https://maps.app.goo.gl/kXEEabyTAmGujRtV7
   - type: gallery
     images:
@@ -44,7 +47,24 @@ sections:
       Habrá autobús gratuito desde la Iglesia  hasta la finca, ida y vuelta.
 
       Os rogamos que nos confirméis si queréis utilizar el servicio  de
-      autobús. 
+      autobús.  
+         
+      Para quienes no utilicen el servicio de  autobús , aquí os dejamos las
+      indicaciones. 
+
+
+      Indicaciones:
+
+
+      A-316 (Autovía del Olivar) dirección a Úbeda/Baeza
+
+      Salida 20-Puente del Obispo Sur
+
+      En la rotonda  tomar la primera salida 
+
+      Seguir recto y en la primera girar a la derecha 
+
+      Dirección (Antiguo Cortijo Gil de Olid)
     pickup_time: Cuando termine la ceremonia
     pickup_location: En cuanto nos confirmen la empresa os diremos donde os recogerá
       para ir a la finca
