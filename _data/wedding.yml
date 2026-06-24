@@ -11,7 +11,7 @@ hero:
   background_image: /assets/img/1000075734-1.png
 music:
   enabled: true
-  file: /assets/audio/leberch-wedding-romantic-262606.mp3
+  file: /assets/audio/Coldplay - A Sky Full Of Stars - Official audio.mp3
   autoplay: true
 sections:
   - type: countdown
