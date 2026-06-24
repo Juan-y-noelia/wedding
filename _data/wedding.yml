@@ -79,7 +79,7 @@ sections:
     whatsapp_number: "+34680654055"
     whatsapp_message: "¡Hola! Confirmo asistencia a la boda. Somos [número]
       personas. Alergias/dietas: [si aplica]."
-    button_label: Confirmar por WhatsApp
+    button_label: Enviar
   - type: rsvp
     title: ¿Asistirás con niños?
     description: ¿Con cuantos?
