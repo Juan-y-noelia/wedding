@@ -25,7 +25,7 @@
     <g class="waves"><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></g>
   </svg>
 </button>
-<audio id="bg-music" src="{{ w.music.file | relative_url }}" loop preload="metadata"></audio>
+<audio id="bg-music" src="{{ w.music.file | relative_url }}" loop preload="metadata"{% if w.music.autoplay %} data-autoplay="true"{% endif %}></audio>
 {% endif %}
 
 <header class="hero" {% if w.hero.background_image and w.hero.background_image != '' %}style="background-image: url('{{ w.hero.background_image | relative_url }}')"{% endif %}>

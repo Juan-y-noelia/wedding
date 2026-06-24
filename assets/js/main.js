@@ -46,5 +46,15 @@
     });
     // ponytail: por si algo externo pausa el audio (fin de pestaña, etc.), resincroniza.
     audio.addEventListener('pause', () => setPlaying(false));
+
+    if (audio.dataset.autoplay === 'true') {
+      const tryPlay = () => audio.play().then(() => setPlaying(true));
+      tryPlay().catch(() => {
+        // ponytail: navegadores bloquean autoplay con sonido; arrancar al primer gesto.
+        const onGesture = () => { tryPlay().catch(() => {}); };
+        window.addEventListener('pointerdown', onGesture, { once: true });
+        window.addEventListener('keydown', onGesture, { once: true });
+      });
+    }
   }
 })();
