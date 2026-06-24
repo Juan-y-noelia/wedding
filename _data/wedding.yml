@@ -10,7 +10,7 @@ hero:
     celebrados con el corazón abierto, rodeados de quienes nos quieren.
   background_image: /assets/img/1000075729.png
 music:
-  enabled: true
+  enabled: false
   file: /assets/audio/Coldplay - A Sky Full Of Stars - Official audio.mp3
   autoplay: true
 sections:
