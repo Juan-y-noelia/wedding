@@ -109,7 +109,7 @@ sections:
     whatsapp_number: "+34680654055"
     button_label: Enviar
   - type: photo_upload
-    title: " Poneros guapos, de lo demás nos encargamos nosotros. Os esperamos."
+    title: ¡¡ Poneros guapos!! ... De lo demás, nos encargamos nosotros. Os esperamos.
     description: Comparte tus fotos. Sube tus fotos del día a nuestro álbum compartido.
     url: https://photos.app.goo.gl/REEMPLAZAR
     button_label: Subir fotos
