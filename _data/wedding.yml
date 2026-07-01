@@ -27,7 +27,8 @@ sections:
   - type: venues
     title: ¿Dónde ?
     ceremony:
-      name: Iglesia  de San Bartolomé 20 horas
+      name: Iglesia  de San Bartolomé
+      address: " 20 horas"
       maps_url: https://maps.app.goo.gl/YvzvEeUkb1caUfd38
     reception:
       name: La Finca de Vandelvira (Antiguo Cortijo Gil de Olid)
