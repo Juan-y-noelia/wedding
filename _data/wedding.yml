@@ -4,7 +4,7 @@ couple:
   hashtag: "#NoeyJuan25"
 date:
   iso: 2026-07-25T20:00:00+00:00
-  display: 25 de julio de 2026
+  display: "25 de julio de 2026   "
 hero:
   greeting: Tras 8 años, 6 meses y 5 días, hay momentos en la vida que merecen ser
     celebrados con el corazón abierto, rodeados de quienes nos quieren.
@@ -27,7 +27,7 @@ sections:
   - type: venues
     title: ¿Dónde ?
     ceremony:
-      name: Iglesia  de San Bartolomé
+      name: Iglesia  de San Bartolomé 20 horas
       maps_url: https://maps.app.goo.gl/YvzvEeUkb1caUfd38
     reception:
       name: La Finca de Vandelvira (Antiguo Cortijo Gil de Olid)
